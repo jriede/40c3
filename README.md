@@ -2,7 +2,7 @@
 40C3: Generative Art
 
 ## Flowers
-[FLOWERS](f)
+[Flowers](https://github.com/jriede/40c3/tree/main/flowers)
 
 ## Leaves
 
