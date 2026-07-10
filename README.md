@@ -11,5 +11,3 @@
 ## Landscapes
 
 ## Bugs
-
-## Snails
